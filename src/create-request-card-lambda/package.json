@@ -1,0 +1,12 @@
+{
+  "name": "create-request-card-lambda",
+  "version": "1.0.0",
+  "description": "Lambda to process card creation requests from an SQS queue.",
+  "main": "index.js",
+  "dependencies": {
+    "@aws-sdk/client-dynamodb": "^3.577.0",
+    "@aws-sdk/lib-dynamodb": "^3.577.0",
+    "uuid": "^9.0.1",
+    "@aws-sdk/client-sqs": "^3.583.0"
+  }
+}

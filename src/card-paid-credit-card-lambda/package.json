@@ -1,0 +1,12 @@
+{
+  "name": "card-paid-credit-card-lambda",
+  "version": "1.0.0",
+  "description": "Pays the used balance of a credit card.",
+  "main": "index.js",
+  "dependencies": {
+    "@aws-sdk/client-dynamodb": "^3.577.0",
+    "@aws-sdk/lib-dynamodb": "^3.577.0",
+    "@aws-sdk/client-sqs": "^3.583.0",
+    "uuid": "^9.0.1"
+  }
+}
